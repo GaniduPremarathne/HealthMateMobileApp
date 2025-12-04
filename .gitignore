@@ -42,3 +42,9 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Ignore the test folder completely
+/test/
+
+# Ignore the specific widget test file
+/test/widget_test.dart
